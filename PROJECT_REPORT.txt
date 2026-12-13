@@ -1,0 +1,51 @@
+﻿INSTAGRAM OSINT & DIGITAL FOOTPRINT ANALYZER
+PROJECT REPORT
+
+1. INTRODUCTION
+This project is a Python-based educational application for analyzing
+manually supplied public Instagram information.
+
+2. OBJECTIVES
+- Understand basic Open Source Intelligence (OSINT).
+- Analyze public profile information.
+- Examine post captions and hashtags.
+- Organize investigation records.
+- Generate structured reports.
+
+3. TECHNOLOGIES
+- Python
+- Pillow
+- ReportLab
+- JSON
+- CSV
+
+4. MODULES
+- Profile Analyzer
+- Post Analyzer
+- Hashtag Analyzer
+- Investigation Manager
+- Analytics Engine
+- CSV Exporter
+- PDF Report Generator
+- Statistics
+- Data Validator
+
+5. METHODOLOGY
+The user manually enters public information.
+The application validates and analyzes the information.
+Results are organized into investigation records.
+Reports can be exported in JSON, CSV and PDF formats.
+
+6. LIMITATIONS
+- No automatic Instagram scraping.
+- No private account access.
+- Analysis depends on manually entered information.
+- Results depend on the accuracy of supplied data.
+
+7. CONCLUSION
+The project demonstrates Python programming, data analysis,
+basic OSINT concepts and digital investigation report generation.
+
+8. ETHICAL CONSIDERATIONS
+The application is intended for educational and lawful use.
+It does not access private messages or restricted information.

@@ -1,0 +1,42 @@
+﻿PROJECT TITLE
+Instagram OSINT & Digital Footprint Analyzer
+
+VERSION
+2.0.0
+
+PROGRAMMING LANGUAGE
+Python
+
+PROJECT DOMAIN
+Cyber Security and Digital Forensics
+
+PROJECT DESCRIPTION
+A Python-based educational application designed to analyze manually
+provided public Instagram information and organize findings into
+structured investigation records.
+
+CORE MODULES
+1. Profile Analyzer
+2. Public Post Analyzer
+3. Hashtag Analyzer
+4. Investigation Manager
+5. Analytics Engine
+6. CSV Exporter
+7. PDF Report Generator
+8. Statistics Module
+9. Data Validator
+
+LIBRARIES
+Pillow
+ReportLab
+
+REPORT FORMATS
+JSON, CSV and PDF
+
+TESTING
+9 unit tests passed.
+Syntax and module import checks passed.
+
+ETHICAL SCOPE
+The application uses manually supplied public information.
+It does not access private accounts, private messages or restricted data.
