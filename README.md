@@ -37,3 +37,14 @@ This application analyzes manually supplied public information. It does not acce
 
 ## Project Type
 Independent Cybersecurity and Python Portfolio Project.
+
+## Application Screenshots
+
+### Main Menu
+![Main Menu](assets/main-menu.png)
+
+### Analysis Screen
+![Analysis Screen](assets/analysis-screen.png)
+
+### Report Screen
+![Report Screen](assets/report-screen.png)
